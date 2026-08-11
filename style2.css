@@ -1,0 +1,61 @@
+header {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    border-radius: 12px;
+    background-image: url(./Imagem2/dia-dos-pais-tem-5-sugestoes-de-kits-do-boticario-por-me-1785522317539.jpg);
+}
+
+body {
+    background-color: azure;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+
+}
+
+button {
+    border: none;
+    width: 100px;
+    height: 36px;
+    cursor: pointer;
+    background-color: lightgreen;
+    font-weight: 800;
+    border-radius: 12px;
+}
+
+#Foto {
+    background-color: antiquewhite;
+    padding: 16px;
+    border-radius: 12px;
+    width: 200px;
+    height: 200px;
+}
+
+div {
+    padding: 8px;
+    background-color: azure;
+    border-radius: 12px;
+   }
+.card{
+    background-color: black;
+    width: 233px;
+    height: 550px;
+    padding: 12px;
+}
+.piorcaso{
+    background-color: black;
+    width: 200px;
+    height: 216px;
+}
